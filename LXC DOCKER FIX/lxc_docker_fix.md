@@ -12,13 +12,11 @@
 2.  Отредактируйте конфигурацию контейнера, файл расположённый на хосте в:
     
 
-text
 
-`/etc/pve/lxc/<ID_контейнера>.conf` 
+```/etc/pve/lxc/<ID_контейнера>.conf```
 
 Добавьте или измените следующие параметры:
 
-text
 
 `unprivileged: 0 lxc.apparmor.profile = unconfined lxc.apparmor.allow_nesting = 1` 
 
